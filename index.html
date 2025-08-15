@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SoulHQ Style – 4 Stages</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="styles.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">S</div>
+      <div class="brand-name">SOUL AI</div>
+    </div>
+
+    <nav class="nav">
+      <!-- Edit stage titles here if you like -->
+      <button class="nav-item active" data-stage="1" title="Stage 1">
+        <span class="icon">🏠</span><span class="label">Stage 1: Assessment</span>
+      </button>
+      <button class="nav-item locked" data-stage="2" title="Stage 2">
+        <span class="icon">📦</span><span class="label">Stage 2: Setup</span>
+      </button>
+      <button class="nav-item locked" data-stage="3" title="Stage 3">
+        <span class="icon">📚</span><span class="label">Stage 3: Engagement</span>
+      </button>
+      <button class="nav-item locked" data-stage="4" title="Stage 4">
+        <span class="icon">🎯</span><span class="label">Stage 4: Mastery</span>
+      </button>
+    </nav>
+
+    <div class="sidebar-foot">© Soul AI</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <h1 class="page-title">Welcome!</h1>
+        <p class="page-sub">Your AI journey starts here.</p>
+      </div>
+      <div class="topbar-right">
+        <button id="contactBtn" class="btn ghost">Contact Us</button>
+      </div>
+    </header>
+
+    <!-- Content container (JS will swap stages here) -->
+    <section id="content" class="content fade-in"></section>
+  </main>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
